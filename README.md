@@ -1,42 +1,83 @@
-Leaf Disease Detection using Deep Learning
-Overview
+# **Leaf Disease Detection using Deep Learning**
 
-This project uses deep learning to automatically detect plant leaf diseases from images. It combines image segmentation (U-Net) and classification (EfficientNet) to improve accuracy and reliability.
+---
 
-Key Features
-Leaf segmentation using U-Net
-Disease classification using EfficientNet
-Supports binary and multi-class prediction
-Model interpretability with Score-CAM
-Dataset
+## **Overview**
 
-PlantVillage Dataset
-https://github.com/spMohanty/PlantVillage-Dataset
+This project focuses on detecting plant leaf diseases using deep learning techniques. It integrates **image segmentation (U-Net)** with **classification (EfficientNet)** to achieve accurate and reliable predictions.
 
-Tech Stack
-Python
-PyTorch
-EfficientNet
-Grad-CAM / Score-CAM
-Project Workflow
-Data preprocessing and augmentation
-Leaf segmentation using U-Net
-Feature extraction and classification
-Visualization using Score-CAM
-How to Run
-1. Install Dependencies
+---
+
+## **Key Features**
+
+* **Leaf segmentation** using U-Net
+* **Disease classification** using EfficientNet
+* Supports **binary and multi-class classification**
+* **Model interpretability** using Score-CAM
+
+---
+
+## **Dataset**
+
+* **PlantVillage Dataset**
+  [https://github.com/spMohanty/PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset)
+
+---
+
+## **Tech Stack**
+
+* **Python**
+* **PyTorch**
+* **EfficientNet**
+* **Grad-CAM / Score-CAM**
+
+---
+
+## **Project Workflow**
+
+1. **Data preprocessing and augmentation**
+2. **Leaf segmentation using U-Net**
+3. **Feature extraction and classification**
+4. **Prediction visualization using Score-CAM**
+
+---
+
+## **Installation**
+
+```bash
 pip install torch torchvision efficientnet_pytorch grad-cam
-2. Run the Project
+```
+
+---
+
+## **Usage**
+
+```bash
 jupyter notebook
-Results
-Accurate detection of leaf diseases
-Improved performance using segmentation + classification
-Visual explanation of model predictions
-Applications
-Smart agriculture
-Crop monitoring systems
-AI-based disease detection tools
-Future Work
-Deploy as a web application
-Add real-time detection
-Extend to multiple crops
+```
+
+---
+
+## **Results**
+
+* **Accurate detection** of plant diseases
+* Improved performance using **segmentation + classification**
+* **Visual explanations** of model predictions
+
+---
+
+## **Applications**
+
+* **Smart agriculture**
+* **Crop disease monitoring**
+* **AI-based farming solutions**
+
+---
+
+## **Future Work**
+
+* **Web or mobile deployment**
+* **Real-time disease detection**
+* **Support for multiple crops**
+
+---
